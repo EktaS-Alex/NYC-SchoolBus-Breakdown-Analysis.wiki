@@ -1,0 +1,4 @@
+Welcome to the NYC-SchoolBus-Breakdown-Analysis wiki!
+
+Students throughout New York City rely on a fleet of thousands of school buses to arrive safely at school in the morning, and at home each evening. But when school buses are delayed, break down, or become stuck in traffic, a host of logistical and safety concerns result. Students miss important class time and may be delayed for extensive periods while the source of the delay is resolved.
+This data analysis will provide information that is adding up to delays and breakdowns of school bus system and things that needs to be consider for mitigating further delays. Like, due to which reasons , how much average delay time because of each reason, borough where it’s happening the most, Bus companies that are most responsible, most reliable vendors, Buses that need to be replaced etc. 
